@@ -61,9 +61,9 @@ Voor andere thema's heb ik het vernoemd naar de type mode, zoals dark-mode en co
 }
 ` 
 ***
-<img width="400" alt="Scherm­afbeelding 2023-11-22 om 12 19 09" src="https://github.com/lisavanmansom/look-and-feel-custom-properties/assets/144007419/91ede960-8fb0-4d3c-9ca6-de703ec7ecc4">
-<img width="400" alt="Scherm­afbeelding 2023-11-22 om 12 19 12" src="https://github.com/lisavanmansom/look-and-feel-custom-properties/assets/144007419/805e4f44-fb6e-4dda-84b5-94fcc7376a01">
-<img width="400" alt="Scherm­afbeelding 2023-11-22 om 12 19 04" src="https://github.com/lisavanmansom/look-and-feel-custom-properties/assets/144007419/09ef449a-b15b-4967-89e8-b0a2f888ac7e">
+<img width="450" alt="Scherm­afbeelding 2023-11-22 om 12 19 09" src="https://github.com/lisavanmansom/look-and-feel-custom-properties/assets/144007419/91ede960-8fb0-4d3c-9ca6-de703ec7ecc4">
+<img width="450" alt="Scherm­afbeelding 2023-11-22 om 12 19 12" src="https://github.com/lisavanmansom/look-and-feel-custom-properties/assets/144007419/805e4f44-fb6e-4dda-84b5-94fcc7376a01">
+<img width="450" alt="Scherm­afbeelding 2023-11-22 om 12 19 04" src="https://github.com/lisavanmansom/look-and-feel-custom-properties/assets/144007419/09ef449a-b15b-4967-89e8-b0a2f888ac7e">
 
 
 
