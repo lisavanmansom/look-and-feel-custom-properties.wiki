@@ -6,7 +6,7 @@ Ik heb voor een aantal huisstijl elementen custom properties aangemaakt en gebru
 
 ## Naamgeving
 
-Voor de kleuren heb ik ze vernoemd naar primair & secundaire, via het cijfer achter het primair of secundair geef ik aan of de kleurcode licht (0) of donker (100) is. Andere elementen zoals een lijstblok heb ik vernoemd naar dat elementen, ook heb ik de transition (hover) daarna vernoemd. Voor de tekst heb ik p, h1, h2 & h3 gebruikt om onderscheid te maken.
+Voor de kleuren heb ik ze vernoemd naar primair & secundaire, via het cijfer achter het primair of secundair geef ik aan of de kleurcode licht (0) of donker (100) is. Andere elementen zoals een lijstblok heb ik vernoemd naar dat elementen, ook heb ik de transition (hover) daarnaar vernoemd. Voor de tekst heb ik p, h1, h2 & h3 gebruikt om onderscheid te maken.
 
 Voor andere thema's heb ik het vernoemd naar de type mode, zoals dark-mode en contrast-mode. :root wordt gebruikt voor de standaard (originele) modus.
 
